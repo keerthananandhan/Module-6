@@ -26,7 +26,42 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+```
+class Beans:
+    def type(self):
+        print("Vegetable")
 
+    def color(self):
+        print("Green")
+
+
+class Mango:
+    def type(self):
+        print("Fruit")
+
+    def color(self):
+        print("Yellow")
+
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+
+# Create objects
+obj_beans = Beans()
+obj_mango = Mango()
+
+# Pass objects to the generic function
+func(obj_beans)
+func(obj_mango)
+```
 ## Output
-
+```
+Vegetable
+Green
+Fruit
+Yellow
+````
 ## Result
+Thus, a Python program demonstrating polymorphism with classes was successfully implemented by defining the Beans and Mango classes with type() and color() methods, creating the generic func(obj) function to invoke those methods dynamically on obj_beans and obj_mango, and displaying Vegetable, Green, Fruit, and Yellow respectively.
